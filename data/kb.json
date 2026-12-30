@@ -1,0 +1,47 @@
+[
+  {
+    "id": "kb001",
+    "chunk_id": "kb001",
+    "title": "内科位置",
+    "content": "内科门诊位于门诊楼2层东侧，靠近电梯口。",
+    "source_url": "https://example-hospital.org/dept/neike",
+    "updated_at": "2026-12-30",
+    "category": "导航"
+  },
+  {
+    "id": "kb002",
+    "chunk_id": "kb002",
+    "title": "挂号流程",
+    "content": "患者可在门诊一楼自助机或线上服务入口挂号，就诊当日请提前30分钟取号。",
+    "source_url": "https://example-hospital.org/guide/register",
+    "updated_at": "2026-12-30",
+    "category": "流程"
+  },
+  {
+    "id": "kb003",
+    "chunk_id": "kb003",
+    "title": "报告领取",
+    "content": "检验报告可在门诊一楼自助报告机打印，也可在线上报告查询入口查看状态。",
+    "source_url": "https://example-hospital.org/guide/report",
+    "updated_at": "2026-12-30",
+    "category": "报告"
+  },
+  {
+    "id": "kb004",
+    "chunk_id": "kb004",
+    "title": "退号规则",
+    "content": "预约成功后如无法就诊，请在就诊日前通过原预约渠道取消预约，演示数据不涉及真实退费。",
+    "source_url": "https://example-hospital.org/guide/cancel",
+    "updated_at": "2026-12-30",
+    "category": "预约"
+  },
+  {
+    "id": "kb005",
+    "chunk_id": "kb005",
+    "title": "抽血注意事项",
+    "content": "空腹抽血建议检查前8小时禁食，可少量饮水，具体以检查项目和医嘱为准。",
+    "source_url": "https://example-hospital.org/guide/blood-test",
+    "updated_at": "2026-12-30",
+    "category": "检查"
+  }
+]
