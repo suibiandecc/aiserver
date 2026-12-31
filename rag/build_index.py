@@ -2,7 +2,7 @@ import json
 from sentence_transformers import SentenceTransformer
 import chromadb
 
-model = SentenceTransformer("BAAI/bge-small-zh-v1.5")
+model = SentenceTransformer(r"E:\models\bge-small-zh-v1.5")
 client = chromadb.PersistentClient(path="./data/chroma")
 col = client.get_or_create_collection("hospital_kb")
 
