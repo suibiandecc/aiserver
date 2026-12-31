@@ -1,0 +1,902 @@
+[
+  {
+    "id": "faq001",
+    "chunk_id": "faq001",
+    "title": "内科在几楼",
+    "content": "内科门诊位于门急诊楼4F，呼吸内科、消化内科、内分泌科等均在此层。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq002",
+    "chunk_id": "faq002",
+    "title": "儿科在几楼",
+    "content": "儿科门诊位于门急诊楼2F，儿童就诊请由家长陪同。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq003",
+    "chunk_id": "faq003",
+    "title": "妇产科在几楼",
+    "content": "妇产科门诊位于门急诊楼3F。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq004",
+    "chunk_id": "faq004",
+    "title": "眼科在几楼",
+    "content": "眼科门诊位于门急诊楼6F。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq005",
+    "chunk_id": "faq005",
+    "title": "口腔科在几楼",
+    "content": "口腔科门诊位于门急诊楼7F。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq006",
+    "chunk_id": "faq006",
+    "title": "皮肤科在几楼",
+    "content": "皮肤科门诊位于门急诊楼7F。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq007",
+    "chunk_id": "faq007",
+    "title": "耳鼻喉科在几楼",
+    "content": "耳鼻喉科门诊位于门急诊楼7F。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq008",
+    "chunk_id": "faq008",
+    "title": "急诊在哪里",
+    "content": "急诊位于门急诊楼1F，24小时开放。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq009",
+    "chunk_id": "faq009",
+    "title": "收费室在哪里",
+    "content": "收费室位于门急诊楼1F。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq010",
+    "chunk_id": "faq010",
+    "title": "药房在哪里",
+    "content": "药房位于门急诊楼1F。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq011",
+    "chunk_id": "faq011",
+    "title": "输液室在几楼",
+    "content": "输液室位于门急诊楼2F。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq012",
+    "chunk_id": "faq012",
+    "title": "抽血窗口在几楼",
+    "content": "检验采血窗口位于门急诊楼2F。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq013",
+    "chunk_id": "faq013",
+    "title": "超声医学科在几楼",
+    "content": "超声医学科位于门急诊楼3F和4F部分区域。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq014",
+    "chunk_id": "faq014",
+    "title": "骨科在几楼",
+    "content": "骨科门诊位于门急诊楼5F。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq015",
+    "chunk_id": "faq015",
+    "title": "肿瘤科在几楼",
+    "content": "肿瘤科门诊位于门急诊楼5F。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq016",
+    "chunk_id": "faq016",
+    "title": "神经外科在几楼",
+    "content": "神经外科门诊位于门急诊楼5F。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq017",
+    "chunk_id": "faq017",
+    "title": "康复科在几楼",
+    "content": "康复医学科位于门急诊楼6F。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq018",
+    "chunk_id": "faq018",
+    "title": "中医科在几楼",
+    "content": "中医科门诊位于门急诊楼6F。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq019",
+    "chunk_id": "faq019",
+    "title": "行政办公区在几楼",
+    "content": "行政办公区位于门急诊楼8F。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq020",
+    "chunk_id": "faq020",
+    "title": "投诉接待室在几楼",
+    "content": "投诉接待室位于门急诊楼8F。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "导航"
+  },
+  {
+    "id": "faq021",
+    "chunk_id": "faq021",
+    "title": "心内科看什么病",
+    "content": "心内科负责高血压、冠心病、心律失常、心衰等心血管疾病诊治。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq022",
+    "chunk_id": "faq022",
+    "title": "呼吸内科看什么病",
+    "content": "呼吸内科负责咳嗽、哮喘、慢阻肺、肺部感染等呼吸系统疾病。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq023",
+    "chunk_id": "faq023",
+    "title": "消化内科看什么病",
+    "content": "消化内科负责胃炎、胃溃疡、肝胆胰疾病、肠病等消化系统疾病。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq024",
+    "chunk_id": "faq024",
+    "title": "内分泌科看什么病",
+    "content": "内分泌科负责糖尿病、甲状腺疾病、骨质疏松等内分泌代谢疾病。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq025",
+    "chunk_id": "faq025",
+    "title": "肾病科看什么病",
+    "content": "肾病科负责肾炎、肾病综合征、慢性肾脏病等。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq026",
+    "chunk_id": "faq026",
+    "title": "血液科看什么病",
+    "content": "血液科负责贫血、血小板异常、血液肿瘤等。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq027",
+    "chunk_id": "faq027",
+    "title": "普外科看什么病",
+    "content": "普外科负责甲状腺、乳腺、胃肠、肝胆等外科疾病。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq028",
+    "chunk_id": "faq028",
+    "title": "骨科看什么病",
+    "content": "骨科负责骨折、关节病、脊柱疾病、运动损伤等。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq029",
+    "chunk_id": "faq029",
+    "title": "神经外科看什么病",
+    "content": "神经外科负责颅脑与脊髓疾病的外科评估。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq030",
+    "chunk_id": "faq030",
+    "title": "泌尿外科看什么病",
+    "content": "泌尿外科负责泌尿系结石、前列腺疾病等。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq031",
+    "chunk_id": "faq031",
+    "title": "妇产科看什么病",
+    "content": "妇产科负责妇科疾病、孕产期保健与产科诊治。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq032",
+    "chunk_id": "faq032",
+    "title": "儿科看什么病",
+    "content": "儿科负责儿童常见病、生长发育与预防接种咨询。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq033",
+    "chunk_id": "faq033",
+    "title": "眼科看什么病",
+    "content": "眼科负责视力检查、眼表疾病、眼底病等。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq034",
+    "chunk_id": "faq034",
+    "title": "口腔科看什么病",
+    "content": "口腔科负责口腔检查、洁牙咨询、正畸咨询与常见口腔病。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq035",
+    "chunk_id": "faq035",
+    "title": "皮肤科看什么病",
+    "content": "皮肤科负责常见皮肤病门诊咨询与诊治。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq036",
+    "chunk_id": "faq036",
+    "title": "耳鼻喉科看什么病",
+    "content": "耳鼻喉科负责耳、鼻、咽喉常见疾病。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq037",
+    "chunk_id": "faq037",
+    "title": "急诊科看什么病",
+    "content": "急诊科处理急危重症，24小时开放。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq038",
+    "chunk_id": "faq038",
+    "title": "中医科看什么病",
+    "content": "中医科提供中医门诊咨询与调理建议。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq039",
+    "chunk_id": "faq039",
+    "title": "康复医学科看什么病",
+    "content": "康复医学科提供术后与功能康复评估。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq040",
+    "chunk_id": "faq040",
+    "title": "便民门诊看什么病",
+    "content": "便民门诊适用于病情稳定、需长期开药的复诊患者。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "科室"
+  },
+  {
+    "id": "faq041",
+    "chunk_id": "faq041",
+    "title": "怎么挂号",
+    "content": "可通过医院官方入口、自助机、人工窗口挂号。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq042",
+    "chunk_id": "faq042",
+    "title": "挂号后要取号吗",
+    "content": "需要，就诊当日请提前30分钟取号报到。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq043",
+    "chunk_id": "faq043",
+    "title": "过号怎么办",
+    "content": "过号需重新排队或按现场指引处理。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq044",
+    "chunk_id": "faq044",
+    "title": "可以退号吗",
+    "content": "就诊日前可通过原预约渠道取消或改约。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq045",
+    "chunk_id": "faq045",
+    "title": "可以改约吗",
+    "content": "可在原预约渠道改约，具体以号源为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq046",
+    "chunk_id": "faq046",
+    "title": "挂号费怎么算",
+    "content": "按物价与医保公开口径执行，以收费窗口结算为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq047",
+    "chunk_id": "faq047",
+    "title": "诊查费是什么",
+    "content": "诊查费为门诊诊疗服务费用，按公开标准收取。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq048",
+    "chunk_id": "faq048",
+    "title": "医保能报销挂号费吗",
+    "content": "以参保地医保政策为准，挂号前请确认医保类型。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq049",
+    "chunk_id": "faq049",
+    "title": "异地医保能挂号吗",
+    "content": "需按参保地要求办理备案，具体以医保口径为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq050",
+    "chunk_id": "faq050",
+    "title": "没带身份证能挂号吗",
+    "content": "请携带有效证件或按现场指引办理临时就诊信息。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq051",
+    "chunk_id": "faq051",
+    "title": "儿童怎么挂号",
+    "content": "儿童挂号请由家长陪同，使用儿童就诊信息。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq052",
+    "chunk_id": "faq052",
+    "title": "老人挂号有便利吗",
+    "content": "门诊大厅提供导医咨询与便民服务。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq053",
+    "chunk_id": "faq053",
+    "title": "怎么预约专家号",
+    "content": "通过官方预约入口选择专家门诊与时段。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq054",
+    "chunk_id": "faq054",
+    "title": "专家号满了怎么办",
+    "content": "可关注放号时间或选择普通门诊。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq055",
+    "chunk_id": "faq055",
+    "title": "挂号后多久有效",
+    "content": "按预约时段就诊，过期需重新取号。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq056",
+    "chunk_id": "faq056",
+    "title": "可以挂当天号吗",
+    "content": "视当日号源情况，可通过自助机或窗口查询。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq057",
+    "chunk_id": "faq057",
+    "title": "怎么查排班",
+    "content": "可通过医院官方入口查询科室排班。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq058",
+    "chunk_id": "faq058",
+    "title": "周末能挂号吗",
+    "content": "周末门诊安排以医院当日排班为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq059",
+    "chunk_id": "faq059",
+    "title": "节假日门诊开放吗",
+    "content": "节假日门诊安排以医院公告为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq060",
+    "chunk_id": "faq060",
+    "title": "挂号信息填错怎么办",
+    "content": "请到门诊事务办理处更正。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "挂号"
+  },
+  {
+    "id": "faq061",
+    "chunk_id": "faq061",
+    "title": "抽血要空腹吗",
+    "content": "空腹抽血建议检查前8小时禁食，可少量饮水。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "检查报告"
+  },
+  {
+    "id": "faq062",
+    "chunk_id": "faq062",
+    "title": "抽血后多久出报告",
+    "content": "常规检验报告时间以检验科告知为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "检查报告"
+  },
+  {
+    "id": "faq063",
+    "chunk_id": "faq063",
+    "title": "报告在哪里打印",
+    "content": "检验报告可在自助报告机打印。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "检查报告"
+  },
+  {
+    "id": "faq064",
+    "chunk_id": "faq064",
+    "title": "线上能查报告吗",
+    "content": "可通过线上报告查询入口查看状态。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "检查报告"
+  },
+  {
+    "id": "faq065",
+    "chunk_id": "faq065",
+    "title": "影像报告怎么取",
+    "content": "影像报告按告知时间领取。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "检查报告"
+  },
+  {
+    "id": "faq066",
+    "chunk_id": "faq066",
+    "title": "检查前要注意什么",
+    "content": "按预约单要求准备，如空腹、憋尿等。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "检查报告"
+  },
+  {
+    "id": "faq067",
+    "chunk_id": "faq067",
+    "title": "超声要预约吗",
+    "content": "超声检查按预约安排进行。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "检查报告"
+  },
+  {
+    "id": "faq068",
+    "chunk_id": "faq068",
+    "title": "CT要预约吗",
+    "content": "CT检查按预约单时间进行。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "检查报告"
+  },
+  {
+    "id": "faq069",
+    "chunk_id": "faq069",
+    "title": "增强CT要注意什么",
+    "content": "按检查单要求做过敏史评估与准备。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "检查报告"
+  },
+  {
+    "id": "faq070",
+    "chunk_id": "faq070",
+    "title": "报告丢了能补打吗",
+    "content": "可到自助报告机或事务办理处咨询补打。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "检查报告"
+  },
+  {
+    "id": "faq071",
+    "chunk_id": "faq071",
+    "title": "报告异常怎么办",
+    "content": "请携带报告到专科门诊由医生解读。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "检查报告"
+  },
+  {
+    "id": "faq072",
+    "chunk_id": "faq072",
+    "title": "体检报告在哪取",
+    "content": "体检报告领取以体检中心告知为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "检查报告"
+  },
+  {
+    "id": "faq073",
+    "chunk_id": "faq073",
+    "title": "检查结果互认吗",
+    "content": "以医院与互认政策公开口径为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "检查报告"
+  },
+  {
+    "id": "faq074",
+    "chunk_id": "faq074",
+    "title": "儿童抽血要注意什么",
+    "content": "儿童抽血请由家长陪同，按护士指引配合。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "检查报告"
+  },
+  {
+    "id": "faq075",
+    "chunk_id": "faq075",
+    "title": "孕妇能做CT吗",
+    "content": "请先告知医生孕情，由医生评估检查必要性。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "检查报告"
+  },
+  {
+    "id": "faq076",
+    "chunk_id": "faq076",
+    "title": "医保怎么报销",
+    "content": "报销范围与比例以参保地政策为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "医保收费"
+  },
+  {
+    "id": "faq077",
+    "chunk_id": "faq077",
+    "title": "异地就医怎么备案",
+    "content": "按参保地要求线上或窗口办理备案。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "医保收费"
+  },
+  {
+    "id": "faq078",
+    "chunk_id": "faq078",
+    "title": "异地就医能直接结算吗",
+    "content": "备案成功后在定点医院按政策结算。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "医保收费"
+  },
+  {
+    "id": "faq079",
+    "chunk_id": "faq079",
+    "title": "挂号费医保报吗",
+    "content": "以参保地医保政策为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "医保收费"
+  },
+  {
+    "id": "faq080",
+    "chunk_id": "faq080",
+    "title": "诊查费医保报吗",
+    "content": "以参保地医保政策为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "医保收费"
+  },
+  {
+    "id": "faq081",
+    "chunk_id": "faq081",
+    "title": "医保卡怎么用",
+    "content": "挂号与结算时按窗口指引使用医保凭证。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "医保收费"
+  },
+  {
+    "id": "faq082",
+    "chunk_id": "faq082",
+    "title": "自费项目有哪些",
+    "content": "以收费清单与医保目录为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "医保收费"
+  },
+  {
+    "id": "faq083",
+    "chunk_id": "faq083",
+    "title": "怎么查费用明细",
+    "content": "可在收费窗口或自助机查询清单。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "医保收费"
+  },
+  {
+    "id": "faq084",
+    "chunk_id": "faq084",
+    "title": "住院医保怎么报",
+    "content": "按参保地住院报销政策与医院结算流程执行。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "医保收费"
+  },
+  {
+    "id": "faq085",
+    "chunk_id": "faq085",
+    "title": "门诊慢特病怎么报",
+    "content": "按参保地门诊慢特病政策办理。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "医保收费"
+  },
+  {
+    "id": "faq086",
+    "chunk_id": "faq086",
+    "title": "医保定点怎么查",
+    "content": "以参保地医保部门公开查询渠道为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "医保收费"
+  },
+  {
+    "id": "faq087",
+    "chunk_id": "faq087",
+    "title": "医保电子凭证能用吗",
+    "content": "以医院结算窗口支持情况为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "医保收费"
+  },
+  {
+    "id": "faq088",
+    "chunk_id": "faq088",
+    "title": "异地备案多久生效",
+    "content": "以参保地医保经办口径为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "医保收费"
+  },
+  {
+    "id": "faq089",
+    "chunk_id": "faq089",
+    "title": "报销比例是多少",
+    "content": "不同参保地、险种、医院级别比例不同，以政策为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "医保收费"
+  },
+  {
+    "id": "faq090",
+    "chunk_id": "faq090",
+    "title": "费用有疑问找谁",
+    "content": "可到收费窗口或门诊事务办理处咨询。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "医保收费"
+  },
+  {
+    "id": "faq091",
+    "chunk_id": "faq091",
+    "title": "轮椅在哪借",
+    "content": "门诊大厅提供轮椅租借，规则以现场为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "便民"
+  },
+  {
+    "id": "faq092",
+    "chunk_id": "faq092",
+    "title": "医院地址在哪",
+    "content": "医院位于解放大道1277号。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "便民"
+  },
+  {
+    "id": "faq093",
+    "chunk_id": "faq093",
+    "title": "地铁怎么到",
+    "content": "可乘地铁2号线至中山公园站，步行至解放大道1277号医院门诊楼入口，具体入口以院区导视为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "便民"
+  },
+  {
+    "id": "faq094",
+    "chunk_id": "faq094",
+    "title": "从哪个门进方便",
+    "content": "具体入口以院区导视为准，门诊大厅为主要入口。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "便民"
+  },
+  {
+    "id": "faq095",
+    "chunk_id": "faq095",
+    "title": "有饮水处吗",
+    "content": "门诊大厅提供饮水等便民服务。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "便民"
+  },
+  {
+    "id": "faq096",
+    "chunk_id": "faq096",
+    "title": "怎么办理就诊卡",
+    "content": "可到门诊事务办理处办理就诊卡。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "便民"
+  },
+  {
+    "id": "faq097",
+    "chunk_id": "faq097",
+    "title": "证明在哪里盖章",
+    "content": "门诊事务办理处可办理证明盖章。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "便民"
+  },
+  {
+    "id": "faq098",
+    "chunk_id": "faq098",
+    "title": "投诉找谁",
+    "content": "可到门急诊楼8F投诉接待室反映，也可先到门诊事务办理处咨询登记，具体以现场指引为准。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "便民"
+  },
+  {
+    "id": "faq099",
+    "chunk_id": "faq099",
+    "title": "国际门诊怎么预约",
+    "content": "国际门诊部为预约制，需提前预约。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "便民"
+  },
+  {
+    "id": "faq100",
+    "chunk_id": "faq100",
+    "title": "车谷院区怎么挂号",
+    "content": "车谷院区按院区指引挂号就诊。",
+    "source_url": "https://www.whuh.com/",
+    "updated_at": "2026-12-31",
+    "category": "便民"
+  }
+]
