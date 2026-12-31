@@ -5,7 +5,7 @@ from rag.retrieve import search
 load_dotenv()
 
 def answer(question: str):
-    hits = search(question, top_k=3, threshold=0.35)
+    hits = search(question, top_k=5, threshold=0.1)
     if not hits:
         return {"answer": "未检索到可靠依据，请咨询院内工作人员。", "sources": []}
 
